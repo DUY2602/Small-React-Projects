@@ -1,0 +1,42 @@
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #4cafef;
+  color: white;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #369ad8;
+  transform: scale(1.05);
+}
+
+.color-box {
+  margin-top: 20px;
+  width: 90vw;
+  height: 90vh;
+  background-color: var(--box-color);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.color-box h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.color-box h2 {
+  margin: 5px 0 0;
+  font-size: 18px;
+  font-weight: 400;
+}
